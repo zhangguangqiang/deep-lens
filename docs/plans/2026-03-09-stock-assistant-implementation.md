@@ -6,7 +6,7 @@
 
 **Architecture:** Modular CLI with data layer (yfinance + SQLite cache), analysis engine (valuation, profitability, growth, health, comparator), and report output (rich terminal + CSV export). Each layer is independent and testable.
 
-**Tech Stack:** Python 3.11+, yfinance, pandas, typer, rich, pydantic, sqlite3, pytest
+**Tech Stack:** Python 3.9+, yfinance, pandas, typer, rich, pydantic, sqlite3, pytest
 
 ---
 
